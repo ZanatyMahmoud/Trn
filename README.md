@@ -2,7 +2,7 @@
 
 <img src="assets/icon/icon-1024.png" width="104" height="104" alt="Trn logo" />
 
-# Trn (ترن)
+# Trrn (ترن)
 
 **Use the SIM in one phone from another phone.**
 A cheap Android phone holds the SIM and stays at home; Trn relays its calls, SMS, contacts and call log to the phone you actually carry, over Wi-Fi.
